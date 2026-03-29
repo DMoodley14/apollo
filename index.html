@@ -3,7 +3,69 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Apollo HIV Course 2026</title>
+
+<!-- Primary SEO -->
+<title>HIV Apollo Course 2026 | HIV Medicine CME Day · London Whitechapel</title>
+<meta name="description" content="HIV Apollo Course 2026 — a one-day CPD-accredited clinical education day for healthcare professionals. Advanced HIV, opportunistic infections, and inpatient management. 19 June 2026, Whitechapel, London. £15 registration.">
+<meta name="keywords" content="HIV Apollo Course, HIV medicine course, HIV CME London, opportunistic infections course, HIV clinical education, advanced HIV training, junior doctor HIV course, Whitechapel HIV course 2026, CPD HIV medicine, Barts Health HIV">
+<meta name="author" content="Dr Nashaba Matin">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.hivapollo.org/">
+
+<!-- Open Graph (Facebook / LinkedIn) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="HIV Apollo Course 2026 | Clinical Education Day · London">
+<meta property="og:description" content="A one-day CPD-accredited course for clinicians involved in caring for patients with advanced HIV and opportunistic infections. 19 June 2026, Whitechapel, London. £15.">
+<meta property="og:url" content="https://www.hivapollo.org/">
+<meta property="og:image" content="https://www.hivapollo.org/Apollo_logo.jpeg">
+<meta property="og:site_name" content="HIV Apollo Course">
+<meta property="og:locale" content="en_GB">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HIV Apollo Course 2026 | Clinical Education Day · London">
+<meta name="twitter:description" content="One-day CPD-accredited HIV medicine course for all clinical professionals. 19 June 2026, Whitechapel, London. £15 registration.">
+<meta name="twitter:image" content="https://www.hivapollo.org/Apollo_logo.jpeg">
+
+<!-- Structured Data: Medical Event -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationEvent",
+  "name": "HIV Apollo Course 2026",
+  "description": "A one-day CPD-accredited clinical education course for healthcare professionals involved in admitting and caring for patients with advanced HIV and opportunistic infections.",
+  "startDate": "2026-06-19T09:30:00",
+  "endDate": "2026-06-19T16:15:00",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+    "@type": "Place",
+    "name": "Milton Lecture Theatre, Garrod Building, QMUL Medical School",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Turner Street",
+      "addressLocality": "Whitechapel",
+      "addressRegion": "London",
+      "postalCode": "E1 2AD",
+      "addressCountry": "GB"
+    }
+  },
+  "organizer": {
+    "@type": "Person",
+    "name": "Dr Nashaba Matin",
+    "jobTitle": "Course Director, HIV Apollo Course"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "15",
+    "priceCurrency": "GBP",
+    "availability": "https://schema.org/InStock",
+    "url": "https://www.tickettailor.com/events/hivapollocourse/2087446"
+  },
+  "url": "https://www.hivapollo.org/"
+}
+</script>
+
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=DM+Mono:wght@300;400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -16,7 +78,7 @@
     --red-glow: #dc2d47;
     --gold: #b8920f;
     --text: #111827;
-    --muted: #64748b;
+    --muted: #4b5968;
     --white: #ffffff;
   }
 
@@ -567,6 +629,42 @@
   }
   .contact-detail-value { font-size: 0.85rem; color: var(--text); }
 
+  /* ── FACULTY ── */
+  #faculty { background: var(--surface); }
+  .faculty-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem; margin-top: 3rem;
+  }
+  .faculty-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 2px 12px rgba(15,20,80,0.06);
+  }
+  .faculty-role {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.62rem; letter-spacing: 0.16em;
+    text-transform: uppercase; color: var(--red);
+    margin-bottom: 0.6rem;
+  }
+  .faculty-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem; font-weight: 700; color: var(--text);
+    line-height: 1.2; margin-bottom: 0.25rem;
+  }
+  .faculty-credentials {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.68rem; color: var(--muted);
+    letter-spacing: 0.06em; margin-bottom: 1.2rem;
+  }
+  .faculty-divider {
+    border: none; border-top: 1px solid var(--border); margin: 1rem 0;
+  }
+  .faculty-bio {
+    font-size: 0.88rem; line-height: 1.75; color: var(--muted);
+  }
+
   /* ── FOOTER ── */
   footer {
     background: var(--black); padding: 3rem;
@@ -581,12 +679,12 @@
   .footer-logo span { color: var(--red); }
   .footer-copy {
     font-family: 'DM Mono', monospace; font-size: 0.68rem;
-    letter-spacing: 0.1em; color: rgba(255,255,255,0.35); text-align: center;
+    letter-spacing: 0.1em; color: rgba(255,255,255,0.6); text-align: center;
   }
   .footer-links { display: flex; gap: 1.5rem; }
   .footer-links a {
     font-family: 'DM Mono', monospace; font-size: 0.68rem;
-    letter-spacing: 0.1em; color: rgba(255,255,255,0.35); text-decoration: none;
+    letter-spacing: 0.1em; color: rgba(255,255,255,0.6); text-decoration: none;
     transition: color 0.2s;
   }
   .footer-links a:hover { color: #f5f2ec; }
@@ -598,6 +696,31 @@
     margin: 0;
   }
 
+  /* ── SKIP LINK ── */
+  .skip-link {
+    position: absolute; top: -48px; left: 1rem; z-index: 9999;
+    background: var(--red); color: var(--white);
+    padding: 0.6rem 1.2rem; border-radius: 2px;
+    font-family: 'Outfit', sans-serif; font-size: 0.9rem; font-weight: 500;
+    text-decoration: none; transition: top 0.2s;
+  }
+  .skip-link:focus { top: 1rem; }
+
+  /* ── FOCUS STYLES ── */
+  :focus-visible {
+    outline: 3px solid var(--red);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+  .btn-primary:focus-visible,
+  .btn-secondary:focus-visible,
+  .btn-book:focus-visible,
+  .nav-cta:focus-visible {
+    outline: 3px solid var(--text);
+    outline-offset: 3px;
+  }
+  .hamburger:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+
   /* ── SCROLL ANIMATIONS ── */
   .fade-in {
     opacity: 0; transform: translateY(24px);
@@ -605,10 +728,57 @@
   }
   .fade-in.visible { opacity: 1; transform: translateY(0); }
 
+  /* ── REDUCED MOTION ── */
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+    .fade-in { opacity: 1; transform: none; transition: none; }
+  }
+
+  /* ── HAMBURGER ── */
+  .hamburger {
+    display: none;
+    flex-direction: column; justify-content: center; gap: 5px;
+    width: 36px; height: 36px; cursor: pointer;
+    background: none; border: none; padding: 4px;
+  }
+  .hamburger span {
+    display: block; width: 100%; height: 2px;
+    background: var(--text); border-radius: 2px;
+    transition: all 0.3s ease;
+  }
+  .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .hamburger.open span:nth-child(2) { opacity: 0; }
+  .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
   /* ── RESPONSIVE ── */
   @media (max-width: 900px) {
-    nav { padding: 1rem 1.5rem; }
-    .nav-links { display: none; }
+    nav { padding: 1rem 1.5rem; position: relative; flex-wrap: wrap; }
+    .hamburger { display: flex; }
+    .nav-links {
+      display: none; flex-direction: column; gap: 0;
+      position: absolute; top: 100%; left: 0; right: 0;
+      background: rgba(255,255,255,0.98);
+      backdrop-filter: blur(16px);
+      border-top: 1px solid var(--border);
+      box-shadow: 0 8px 24px rgba(15,20,80,0.1);
+      padding: 0.5rem 0;
+    }
+    .nav-links.open { display: flex; }
+    .nav-links li { width: 100%; }
+    .nav-links a {
+      display: block; padding: 0.85rem 1.5rem;
+      font-size: 0.8rem; border-bottom: 1px solid var(--border);
+    }
+    .nav-links li:last-child a { border-bottom: none; }
+    .nav-cta {
+      margin: 0.5rem 1.5rem !important;
+      display: block; text-align: center;
+      padding: 0.75rem !important;
+    }
     .hero { grid-template-columns: 1fr; }
     .hero-visual { display: none; }
     .hero-content { padding: 7rem 2rem 4rem; }
@@ -616,23 +786,31 @@
     .highlights-grid, .archive-grid { grid-template-columns: 1fr; }
     .container { padding: 0 1.5rem; }
     .booking-detail-grid { grid-template-columns: 1fr; }
+    .faculty-grid { grid-template-columns: 1fr; }
   }
 </style>
 </head>
 <body>
+<a href="#main" class="skip-link">Skip to main content</a>
 
 <!-- NAV -->
-<nav>
-  <div class="nav-logo">Apollo<span>·</span>HIV</div>
-  <ul class="nav-links">
+<nav aria-label="Main navigation">
+  <a href="#main" class="nav-logo" aria-label="HIV Apollo Course — go to main content"><img src="Apollo_logo.jpeg" alt="HIV Apollo Course logo" style="height: 80px; width: auto;"></a>
+  <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="nav-links">
     <li><a href="#about">About</a></li>
-    <li><a href="#highlights">Course</a></li>
+   
     <li><a href="#agenda">Agenda</a></li>
+    <li><a href="#faculty">Faculty</a></li>
     <li><a href="#archive">Archive</a></li>
     <li><a href="#contact">Contact</a></li>
-    <li><a href="https://www.tickettailor.com" target="_blank" class="nav-cta">Book Now →</a></li>
+    <li><a href="https://www.tickettailor.com/events/hivapollocourse/2087446" target="_blank" rel="noopener noreferrer" class="nav-cta" aria-label="Book now — opens in new tab">Book Now →</a></li>
   </ul>
 </nav>
+
+<main id="main">
 
 <!-- HERO -->
 <section class="hero">
@@ -644,8 +822,8 @@
 
   <div class="hero-content">
     <div class="hero-badge">Registrations Open · 2026</div>
-    <h1>Apollo<br><em>HIV</em><br>Course</h1>
-    <p class="hero-subtitle">Advanced Clinical Education for Junior Doctors</p>
+    <h1><em>HIV</em><br>Apollo<br>Course</h1>
+    <p class="hero-subtitle">Bringing together healthcare professionals and allied professionals taking care of people living with HIV</p>
     <div class="hero-meta">
       <div class="hero-meta-item"><strong>Friday 19 June 2026</strong></div>
       <div class="hero-meta-item">Milton Lecture Theatre, Garrod Building</div>
@@ -653,7 +831,7 @@
       <div class="hero-meta-item"><strong>Full day · Refreshments &amp; Lunch Included</strong></div>
     </div>
     <div class="hero-actions">
-      <a href="https://www.tickettailor.com" target="_blank" class="btn-primary">Reserve Your Place →</a>
+      <a href="https://www.tickettailor.com/events/hivapollocourse/2087446" target="_blank" rel="noopener noreferrer" class="btn-primary" aria-label="Reserve your place — opens in new tab">Reserve Your Place →</a>
       <a href="#agenda" class="btn-secondary">View Agenda</a>
     </div>
   </div>
@@ -661,20 +839,20 @@
   <div class="hero-visual">
     <div class="hero-card-stack">
       <div class="info-card info-card-1">
-        <div class="card-label">Focus Area</div>
-        <div class="card-value">Advanced HIV</div>
-        <div class="card-sub">Inpatient management & pathology</div>
+        <div class="card-label">Who Should Attend</div>
+        <div class="card-value">All Clinicians</div>
+        <div class="card-sub">All professional groups in clinical settings</div>
       </div>
       <div class="info-card info-card-main">
         <div class="card-label">19 June 2026 · London</div>
-        <div class="card-value">A day built for the wards</div>
-        <div class="card-sub">Practical, case-led teaching from senior HIV clinicians — designed specifically for FY1, FY2, and CMTs managing HIV on the wards.</div>
+        <div class="card-value">Built for all clinical settings</div>
+        <div class="card-sub">A learning and networking environment for clinicians involved in admitting and caring for patients with advanced HIV — refreshing knowledge and strengthening referral pathways.</div>
         <hr class="card-divider">
         <div class="card-label">Supported by</div>
         <div class="sponsor-logos">
-          <span class="sponsor-pill">ViiV</span>
-          <span class="sponsor-pill">Gilead</span>
-          <span class="sponsor-pill">MSD</span>
+         
+          <span class="sponsor-pill">Gilead Sciences</span>
+    
         </div>
       </div>
       <div class="info-card info-card-2">
@@ -692,25 +870,25 @@
     <div class="about-grid">
       <div class="fade-in">
         <div class="section-tag">// About the Course</div>
-        <h2 class="section-title">Built by<br>clinicians,<br>for clinicians.</h2>
+        <h2 class="section-title">About the<br>Course.</h2>
         <p class="section-body">
-          Apollo HIV is a one-day intensive course designed to equip junior doctors with the clinical confidence to manage complex HIV presentations on the inpatient wards. The programme focuses on real-world scenarios: advanced HIV, opportunistic infections, inpatient pathology, and the nuanced decisions that don't appear in textbooks.
+          HIV Apollo is a one-day intensive course designed for clinicians from all professional groups working in clinical settings who are involved in admitting and caring for patients with advanced HIV and opportunistic infections. The programme focuses on real-world scenarios: advanced HIV, opportunistic infections, inpatient pathology, and the nuanced decisions that don't appear in textbooks.
         </p>
         <p class="section-body" style="margin-top:1rem">
-          Course content is determined entirely by the Apollo HIV faculty — independent of industry sponsorship. Teaching is evidence-based, practical, and directly applicable the next time you're on the wards.
+          The course provides a learning and networking environment with the goal of refreshing knowledge and strengthening referral pathways. Course content is determined entirely by the HIV Apollo faculty — independent of industry sponsorship. Teaching is evidence-based, practical, and directly applicable the next time you're on the wards.
         </p>
         <div class="about-stats">
           <div class="stat-box">
             <div class="stat-number">1</div>
-            <div class="stat-label">Intensive day</div>
+            <div class="stat-label">Full Day Intensive</div>
           </div>
           <div class="stat-box">
-            <div class="stat-number">FY–CMT</div>
-            <div class="stat-label">Target audience</div>
+            <div class="stat-number">5</div>
+            <div class="stat-label">CPD Hours</div>
           </div>
           <div class="stat-box">
-            <div class="stat-number">CPD</div>
-            <div class="stat-label">Accredited hours</div>
+            <div class="stat-number">3</div>
+            <div class="stat-label">Sessions</div>
           </div>
           <div class="stat-box">
             <div class="stat-number">London</div>
@@ -722,7 +900,7 @@
         <div class="about-accent"></div>
         <div class="about-accent-2"></div>
         <div class="about-img-frame">
-          <div class="virus-pattern"></div>
+          <div class="virus-pattern" aria-hidden="true"></div>
           <div class="img-placeholder-text">
             Course Photo<br><br>
             📸 Upload your image here<br>
@@ -734,47 +912,7 @@
   </div>
 </section>
 
-<!-- HIGHLIGHTS -->
-<section id="highlights">
-  <div class="container">
-    <div class="fade-in">
-      <div class="section-tag">// What You'll Learn</div>
-      <h2 class="section-title">The curriculum.</h2>
-    </div>
-    <div class="highlights-grid fade-in">
-      <div class="highlight-card">
-        <div class="highlight-icon">🦠</div>
-        <h3>Advanced HIV Pathology</h3>
-        <p>Deep dives into late-presenting HIV, AIDS-defining illnesses, and the diagnostic approach to the unwell HIV-positive inpatient — with real case presentations.</p>
-      </div>
-      <div class="highlight-card">
-        <div class="highlight-icon">🏥</div>
-        <h3>Inpatient Management</h3>
-        <p>ART in the acute setting, drug interactions, starting treatment in critically unwell patients, and navigating the multidisciplinary team.</p>
-      </div>
-      <div class="highlight-card">
-        <div class="highlight-icon">🔬</div>
-        <h3>Opportunistic Infections</h3>
-        <p>Recognition and first-line management of PCP, cryptococcal meningitis, CMV disease, toxoplasmosis, and more — the presentations you need to know cold.</p>
-      </div>
-      <div class="highlight-card">
-        <div class="highlight-icon">💊</div>
-        <h3>ART Essentials</h3>
-        <p>A practical overview of current antiretroviral regimens, resistance principles, and what every junior doctor should know before prescribing or withholding ART.</p>
-      </div>
-      <div class="highlight-card">
-        <div class="highlight-icon">⚖️</div>
-        <h3>Ethics & Communication</h3>
-        <p>Disclosure, confidentiality, and the challenging conversations unique to HIV care — handled with practical frameworks from experienced clinicians.</p>
-      </div>
-      <div class="highlight-card">
-        <div class="highlight-icon">🩺</div>
-        <h3>Case-Based Learning</h3>
-        <p>Interactive cases throughout the day, modelled on real ward scenarios. Walk away with patterns and decision tools you'll use from day one.</p>
-      </div>
-    </div>
-  </div>
-</section>
+
 
 <!-- AGENDA -->
 <section id="agenda">
@@ -784,69 +922,97 @@
       <h2 class="section-title">The day.</h2>
     </div>
     <div class="agenda-note fade-in">
-      <span class="agenda-note-icon">ℹ</span>
-      <span>The detailed agenda will be published closer to the date. The overview below reflects confirmed session themes. Full faculty and speaker information will follow. Content is wholly determined by the Apollo HIV faculty.</span>
+      <span class="agenda-note-icon" aria-hidden="true">ℹ</span>
+      <span>The overview below reflects confirmed session themes. Content is wholly determined by the HIV Apollo faculty.</span>
     </div>
     <div class="timeline fade-in">
-      <div class="timeline-item">
-        <div class="timeline-dot"></div>
-        <div class="timeline-time">08:30</div>
-        <div class="timeline-title">Registration &amp; Welcome Coffee</div>
-        <div class="timeline-detail">Arrival, badge collection, refreshments. Milton Lecture Theatre, Garrod Building, Whitechapel.</div>
-      </div>
-      <div class="timeline-item">
-        <div class="timeline-dot"></div>
-        <div class="timeline-time">09:00</div>
-        <div class="timeline-title">Opening Address &amp; Scene Setting</div>
-        <div class="timeline-detail">The epidemiology of advanced HIV in London today. Why this matters on your wards right now.</div>
-      </div>
-      <div class="timeline-item">
+      <div class="timeline-item timeline-break">
         <div class="timeline-dot"></div>
         <div class="timeline-time">09:30</div>
-        <div class="timeline-title">Session 1 — Advanced HIV Pathology</div>
-        <div class="timeline-detail">AIDS-defining conditions, staging, and the approach to late presentation. Case-based format.</div>
+        <div class="timeline-title">Arrival Tea &amp; Coffee</div>
+        <div class="timeline-detail">Served outside the Milton Lecture Theatre.</div>
       </div>
       <div class="timeline-item">
         <div class="timeline-dot"></div>
-        <div class="timeline-time">10:45</div>
-        <div class="timeline-title">Session 2 — Opportunistic Infections</div>
-        <div class="timeline-detail">PCP, Cryptococcus, CMV, Toxoplasma — recognition, investigation, and first-line management.</div>
+        <div class="timeline-time">09:55</div>
+        <div class="timeline-title">Welcome</div>
+        <div class="timeline-detail">Dr Nashaba Matin, Course Director</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-time">10:00</div>
+        <div class="timeline-title">Session 1</div>
+        <div class="timeline-detail"></div>
       </div>
       <div class="timeline-item timeline-break">
         <div class="timeline-dot"></div>
-        <div class="timeline-time">12:15</div>
-        <div class="timeline-title">Lunch &amp; Networking</div>
-        <div class="timeline-detail">Full lunch provided. Informal discussion with faculty.</div>
+        <div class="timeline-time">12:00</div>
+        <div class="timeline-title">Lunch</div>
+        <div class="timeline-detail">Served outside the Milton Lecture Theatre.</div>
       </div>
       <div class="timeline-item">
         <div class="timeline-dot"></div>
-        <div class="timeline-time">13:15</div>
-        <div class="timeline-title">Session 3 — Inpatient ART Management</div>
-        <div class="timeline-detail">Starting, stopping, or continuing ART in the acute setting. Drug-drug interactions. Prescribing confidence.</div>
+        <div class="timeline-time">13:00</div>
+        <div class="timeline-title">Session 2</div>
+        <div class="timeline-detail"></div>
       </div>
-      <div class="timeline-item">
+      <div class="timeline-item timeline-break">
         <div class="timeline-dot"></div>
         <div class="timeline-time">14:30</div>
-        <div class="timeline-title">Session 4 — Communication &amp; Ethics in HIV</div>
-        <div class="timeline-detail">Confidentiality, disclosure, and navigating difficult conversations — with worked examples.</div>
+        <div class="timeline-title">Tea &amp; Coffee</div>
+        <div class="timeline-detail">Served outside the Milton Lecture Theatre.</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-time">14:45</div>
+        <div class="timeline-title">Session 3</div>
+        <div class="timeline-detail"></div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-time">16:00</div>
+        <div class="timeline-title">Closing</div>
+        <div class="timeline-detail">Dr Nashaba Matin, Course Director</div>
       </div>
       <div class="timeline-item timeline-break">
         <div class="timeline-dot"></div>
-        <div class="timeline-time">15:30</div>
-        <div class="timeline-title">Afternoon Break</div>
-        <div class="timeline-detail">Refreshments provided.</div>
+        <div class="timeline-time">16:15</div>
+        <div class="timeline-title">Farewell Wine Reception</div>
+        <div class="timeline-detail">Served outside the Milton Lecture Theatre.</div>
       </div>
-      <div class="timeline-item">
-        <div class="timeline-dot"></div>
-        <div class="timeline-time">15:50</div>
-        <div class="timeline-title">Session 5 — Complex Case Workshop</div>
-        <div class="timeline-detail">Small group interactive case discussions. Apply the day's learning to challenging scenarios.</div>
+    </div>
+  </div>
+</section>
+
+<!-- FACULTY -->
+<section id="faculty">
+  <div class="container">
+    <div class="fade-in">
+      <div class="section-tag">// Course Faculty</div>
+      <h2 class="section-title">The team.</h2>
+      <p class="section-body">HIV Apollo is led by an experienced faculty of NHS consultants in HIV medicine, each committed to practical, evidence-based education.</p>
+    </div>
+    <div class="faculty-grid fade-in">
+      <div class="faculty-card">
+        <div class="faculty-role">Course Director</div>
+        <div class="faculty-name">Dr Nashaba Matin</div>
+        <div class="faculty-credentials">FRCP, MPH, MFPHM, Dip HIV Med</div>
+        <hr class="faculty-divider">
+        <p class="faculty-bio">I am the course founder and director for the HIV Apollo course. My vision is to create an educational opportunity for colleagues to update and revise their knowledge, expertise and confidence in the initial presentation and management of HIV associated opportunistic infections in the hospital setting. I am a consultant in HIV medicine and have worked extensively in acute care for patients with advanced HIV and opportunistic infections in the London, UK and overseas (Bangladesh). I am involved in post graduate medical training and I am a post graduate examiner for the Royal College of Physicians MRCP exams and the Society of Apothecaries, Diploma of HIV Medicine.</p>
       </div>
-      <div class="timeline-item">
-        <div class="timeline-dot"></div>
-        <div class="timeline-time">17:00</div>
-        <div class="timeline-title">Q&amp;A Panel &amp; Close</div>
-        <div class="timeline-detail">Open questions to the faculty panel. Certificate distribution. Course close.</div>
+      <div class="faculty-card">
+        <div class="faculty-role">Education Faculty</div>
+        <div class="faculty-name">Dr Subathira Dakshina</div>
+        <div class="faculty-credentials">FRCP</div>
+        <hr class="faculty-divider">
+        <p class="faculty-bio">I am a Consultant in HIV Medicine at Barts Health NHS Trust. My clinical expertise and interests lie in re-engaging difficult to engage patients and advanced complex HIV clinical presentations. I am passionate about medical education and have a MSc from UCL/RCP in Medical Education. I have various medical education roles including an examiner for the Diploma in HIV Medicine and I am a Clinical Educator for the Trust.</p>
+      </div>
+      <div class="faculty-card">
+        <div class="faculty-role">Education Faculty</div>
+        <div class="faculty-name">Dr Simon Rackstraw</div>
+        <div class="faculty-credentials">FRCP</div>
+        <hr class="faculty-divider">
+        <p class="faculty-bio">I work as a Consultant HIV Physician at Bartshealth NHS Trust in London, where I am the lead clinician for HIV rehabilitation and run a specialist clinic for patients with HIV related neurological disorders. I am also the Medical Director of Mildmay Hospital UK, a specialist hospital for HIV rehabilitation which has the only inpatient rehabilitation unit for patients with HIV related neurological disorders in Europe.</p>
       </div>
     </div>
   </div>
@@ -858,18 +1024,18 @@
     <div class="fade-in">
       <div class="section-tag">// Previous Meetings</div>
       <h2 class="section-title">The archive.</h2>
-      <p class="section-body">Slides, photos, and resources from previous Apollo HIV courses. All materials are shared for educational purposes.</p>
+      <p class="section-body">Slides, photos, and resources from previous HIV Apollo courses. All materials are shared for educational purposes.</p>
     </div>
     <div class="archive-grid fade-in">
       <!-- Card 1 -->
       <div class="archive-card">
         <div class="archive-img">
-          <div class="virus-pattern"></div>
+          <div class="virus-pattern" aria-hidden="true"></div>
           <div class="archive-img-text">📸 Upload course photos<br><span style="font-size:0.6rem;opacity:0.5">16:9 ratio recommended</span></div>
         </div>
         <div class="archive-body">
-          <div class="archive-year">// 2024 Course</div>
-          <h3>Apollo HIV 2024</h3>
+          <div class="archive-year">// 2025 Course</div>
+          <h3>HIV Apollo 2025</h3>
           <p>Focused on opportunistic infections and ART in the acute setting. Attended by 80+ junior doctors from across London.</p>
           <div class="archive-links">
             <a href="#" class="archive-link">📄 Agenda</a>
@@ -878,41 +1044,7 @@
           </div>
         </div>
       </div>
-      <!-- Card 2 -->
-      <div class="archive-card">
-        <div class="archive-img">
-          <div class="virus-pattern"></div>
-          <div class="archive-img-text">📸 Upload course photos<br><span style="font-size:0.6rem;opacity:0.5">16:9 ratio recommended</span></div>
-        </div>
-        <div class="archive-body">
-          <div class="archive-year">// 2023 Course</div>
-          <h3>Apollo HIV 2023</h3>
-          <p>HIV in the emergency setting — late presenters, immune reconstitution, and MDT working. A highly-rated year.</p>
-          <div class="archive-links">
-            <a href="#" class="archive-link">📄 Agenda</a>
-            <a href="#" class="archive-link">📊 Slides</a>
-            <a href="#" class="archive-link">🎬 Video</a>
-          </div>
-        </div>
-      </div>
-      <!-- Card 3 -->
-      <div class="archive-card">
-        <div class="archive-img">
-          <div class="virus-pattern"></div>
-          <div class="archive-img-text">📸 Upload course photos<br><span style="font-size:0.6rem;opacity:0.5">16:9 ratio recommended</span></div>
-        </div>
-        <div class="archive-body">
-          <div class="archive-year">// 2022 Course</div>
-          <h3>Apollo HIV 2022</h3>
-          <p>Return to in-person teaching post-pandemic. Sessions on ART fundamentals, TB/HIV co-infection, and clinical communication.</p>
-          <div class="archive-links">
-            <a href="#" class="archive-link">📄 Agenda</a>
-            <a href="#" class="archive-link">📊 Slides</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
+     
 </section>
 
 <!-- BOOKING -->
@@ -923,8 +1055,8 @@
         <div class="section-tag">// Register · 2026</div>
         <h2 class="section-title">Secure your<br>place today.</h2>
         <div class="booking-info">
-          <p>Tickets for Apollo HIV 2026 are now live. Places are limited to maintain course quality — we recommend booking early. All registrations are handled securely via Ticket Tailor.</p>
-          <p>The course is aimed at FY1, FY2, and core medical trainees (CMT). Registrars and other interested doctors are also welcome to attend.</p>
+          <p>Tickets for HIV Apollo 2026 are now live. Places are limited to maintain course quality — we recommend booking early. All registrations are handled securely via Ticket Tailor.</p>
+          <p>The course is open to clinicians from all professional groups working in clinical settings. All refreshments and lunch are provided throughout the day.</p>
         </div>
         <div class="booking-detail-grid">
           <div class="booking-detail">
@@ -937,19 +1069,19 @@
           </div>
           <div class="booking-detail">
             <div class="booking-detail-label">Venue</div>
-            <div class="booking-detail-value">Milton Lecture Theatre, Garrod Building</div>
+            <div class="booking-detail-value">Milton Lecture Theatre, Garrod Building, QMUL Medical School</div>
           </div>
           <div class="booking-detail">
             <div class="booking-detail-label">Location</div>
-            <div class="booking-detail-value">Turner St, Whitechapel E1 2AD</div>
+            <div class="booking-detail-value">Turner St, Whitechapel E1 2AD — moments from Whitechapel station (Elizabeth, Overground, District &amp; Hammersmith &amp; City lines)</div>
           </div>
         </div>
       </div>
       <div class="fade-in">
         <div class="price-card">
           <div class="price-label">// 2026 Registration</div>
-          <div class="price-amount">TBC</div>
-          <div class="price-note">Full day registration — all levels of training welcome</div>
+          <div class="price-amount">£15</div>
+          <div class="price-note">Full day registration — open to all clinical professional groups</div>
           <ul class="price-includes">
             <li>Full day teaching programme</li>
             <li>Morning refreshments &amp; coffee</li>
@@ -959,7 +1091,7 @@
             <li>CPD certificate</li>
             <li>Networking with faculty</li>
           </ul>
-          <a href="https://www.tickettailor.com" target="_blank" class="btn-book">Book via Ticket Tailor →</a>
+          <a href="https://www.tickettailor.com/events/hivapollocourse/2087446" target="_blank" rel="noopener noreferrer" class="btn-book">Book via Ticket Tailor →</a>
         </div>
       </div>
     </div>
@@ -972,12 +1104,15 @@
     <div class="section-tag" style="text-align:center; margin-bottom:0.5rem;">// Industry Support</div>
     <h2 class="section-title" style="font-size:2rem;">Supported by</h2>
     <div class="sponsor-bar fade-in">
-      <div class="sponsor-badge">ViiV Healthcare</div>
+     
       <div class="sponsor-badge">Gilead Sciences</div>
-      <div class="sponsor-badge">MSD</div>
+     
     </div>
     <p class="sponsor-disclaimer fade-in">
-      Apollo HIV 2026 is supported by ViiV Healthcare, Gilead Sciences, and MSD for catering and logistics only. <strong>All course content is determined independently by the Apollo HIV faculty.</strong> Industry partners have no influence over the educational programme.
+      HIV Apollo 2026 is supported by Gilead Sciences for catering and logistics only. <strong>All course content is determined independently by the HIV Apollo faculty.</strong> Industry partners have no influence over the educational programme.
+    </p>
+    <p class="sponsor-disclaimer fade-in" style="margin-top:1rem;">
+      <strong>CPD Accreditation:</strong> Continuing Professional Development accreditation has been approved for the previous meeting from the Royal College of Physicians (UK).
     </p>
   </div>
 </section>
@@ -990,59 +1125,35 @@
       <h2 class="section-title">Contact us.</h2>
     </div>
     <div class="contact-grid">
-      <div class="contact-form-area fade-in">
-        <div class="form-row">
-          <label class="form-label">Your name</label>
-          <input type="text" class="form-input" placeholder="Dr. Jane Smith">
-        </div>
-        <div class="form-row">
-          <label class="form-label">Email address</label>
-          <input type="email" class="form-input" placeholder="jane.smith@nhs.net">
-        </div>
-        <div class="form-row">
-          <label class="form-label">I am a...</label>
-          <select class="form-select">
-            <option>FY1 / FY2 Doctor</option>
-            <option>Core Medical Trainee</option>
-            <option>Specialty Registrar</option>
-            <option>Other</option>
-          </select>
-        </div>
-        <div class="form-row">
-          <label class="form-label">Message</label>
-          <textarea class="form-textarea" placeholder="Questions about the course, accessibility requirements, group bookings..."></textarea>
-        </div>
-        <button class="form-submit">Send Message</button>
-      </div>
       <div class="contact-info fade-in">
         <h3>We'd love<br>to hear from you.</h3>
-        <p>Whether you have questions about the programme, require accessibility adjustments, or are interested in group bookings — get in touch with the Apollo HIV team.</p>
+        <p>Whether you have questions about the programme, require accessibility adjustments, or are interested in group bookings — get in touch with the HIV Apollo team.</p>
         <div class="contact-detail-item">
-          <div class="contact-icon">📍</div>
+          <div class="contact-icon" aria-hidden="true">📍</div>
           <div>
             <div class="contact-detail-label">Venue</div>
-            <div class="contact-detail-value">Milton Lecture Theatre, Garrod Building<br>Turner Street, Whitechapel, E1 2AD</div>
+            <div class="contact-detail-value">Milton Lecture Theatre, Garrod Building<br>QMUL Medical School, Turner Street, Whitechapel, E1 2AD<br><span style="font-size:0.8rem;color:var(--muted);">Moments from Whitechapel station — Elizabeth, Overground, District &amp; Hammersmith &amp; City lines</span></div>
           </div>
         </div>
         <div class="contact-detail-item">
-          <div class="contact-icon">🗓</div>
+          <div class="contact-icon" aria-hidden="true">🗓</div>
           <div>
             <div class="contact-detail-label">Date</div>
             <div class="contact-detail-value">Friday 19 June 2026</div>
           </div>
         </div>
         <div class="contact-detail-item">
-          <div class="contact-icon">🎟</div>
+          <div class="contact-icon" aria-hidden="true">🎟</div>
           <div>
             <div class="contact-detail-label">Tickets</div>
-            <div class="contact-detail-value">Via Ticket Tailor — link in navigation</div>
+            <div class="contact-detail-value">Via Ticket Tailor — <a href="https://www.tickettailor.com/events/hivapollocourse/2087446" target="_blank" rel="noopener noreferrer" aria-label="Book your place on Ticket Tailor (opens in new tab)">Book your place</a></div>
           </div>
         </div>
         <div class="contact-detail-item">
-          <div class="contact-icon">✉️</div>
+          <div class="contact-icon" aria-hidden="true">✉️</div>
           <div>
             <div class="contact-detail-label">Email</div>
-            <div class="contact-detail-value">apollohivcourse@gmail.com</div>
+            <div class="contact-detail-value"><a href="mailto:apollohivcourse@gmail.com">apollohivcourse@gmail.com</a></div>
           </div>
         </div>
       </div>
@@ -1050,20 +1161,39 @@
   </div>
 </section>
 
+</main>
+
 <!-- FOOTER -->
-<footer>
-  <div class="footer-logo">Apollo<span>·</span>HIV</div>
-  <div class="footer-copy">© 2026 Apollo HIV Course · All rights reserved<br>Course content is independent of industry sponsorship.</div>
+<footer style="background: var(--white); border-top: 1px solid var(--border);" aria-label="Site footer">
+  <a href="#main" class="footer-logo" aria-label="HIV Apollo Course — back to top"><img src="Apollo_logo.jpeg" alt="HIV Apollo Course logo" style="height: 80px; width: auto;"></a>
+  <div class="footer-copy" style="color: var(--muted);">© 2026 HIV Apollo Course · All rights reserved<br>Course content is independent of industry sponsorship.<br>Designed by WebsiteDoc</div>
+  
   <div class="footer-links">
-    <a href="#about">About</a>
-    <a href="#agenda">Agenda</a>
-    <a href="#archive">Archive</a>
-    <a href="#contact">Contact</a>
-    <a href="https://www.tickettailor.com" target="_blank">Book →</a>
+    <a href="#about" style="color: var(--muted);">About</a>
+    <a href="#agenda" style="color: var(--muted);">Agenda</a>
+    <a href="#archive" style="color: var(--muted);">Archive</a>
+    <a href="#contact" style="color: var(--muted);">Contact</a>
+    <a href="https://www.tickettailor.com/events/hivapollocourse/2087446" target="_blank" rel="noopener noreferrer" style="color: var(--muted);">Book →</a>
   </div>
 </footer>
 
 <script>
+  // Hamburger menu
+  const hamburger = document.getElementById('hamburger');
+  const navMenu = document.getElementById('nav-links');
+  hamburger.addEventListener('click', () => {
+    const isOpen = hamburger.classList.toggle('open');
+    navMenu.classList.toggle('open');
+    hamburger.setAttribute('aria-expanded', isOpen);
+  });
+  navMenu.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      hamburger.classList.remove('open');
+      navMenu.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
+    });
+  });
+
   // Scroll fade-in
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(e => {
@@ -1085,15 +1215,6 @@
     });
   });
 
-  // Form submit
-  document.querySelector('.form-submit').addEventListener('click', function() {
-    this.textContent = 'Message sent ✓';
-    this.style.background = '#2a6b3a';
-    setTimeout(() => {
-      this.textContent = 'Send Message';
-      this.style.background = '';
-    }, 3000);
-  });
 </script>
 </body>
 </html>
